@@ -1,0 +1,12 @@
+.vs/
+.vscode/
+bin/
+obj/
+*.user
+*.suo
+*.db
+*.mdf
+*.ldf
+.env
+/Fotoğraflar/
+/images1.jpg
