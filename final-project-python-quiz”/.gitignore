@@ -1,0 +1,10 @@
+.vs/
+.vscode/
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite*
+*.sqbpro
+.env
+.venv/
